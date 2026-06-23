@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multiple Time Zones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Digital Clock</h1>
+        <p class="subtitle">Real-time in Different Time Zones</p>
+        
+        <div class="clocks-grid">
+            <!-- New York -->
+            <div class="clock-card">
+                <h2 class="timezone">New York</h2>
+                <div class="time" id="ny-time">--:--:--</div>
+                <p class="timezone-code">America/New_York (UTC-5/-4)</p>
+            </div>
+            
+            <!-- London -->
+            <div class="clock-card">
+                <h2 class="timezone">London</h2>
+                <div class="time" id="london-time">--:--:--</div>
+                <p class="timezone-code">Europe/London (UTC+0/+1)</p>
+            </div>
+            
+            <!-- Tokyo -->
+            <div class="clock-card">
+                <h2 class="timezone">Tokyo</h2>
+                <div class="time" id="tokyo-time">--:--:--</div>
+                <p class="timezone-code">Asia/Tokyo (UTC+9)</p>
+            </div>
+            
+            <!-- Dubai -->
+            <div class="clock-card">
+                <h2 class="timezone">Dubai</h2>
+                <div class="time" id="dubai-time">--:--:--</div>
+                <p class="timezone-code">Asia/Dubai (UTC+4)</p>
+            </div>
+            
+            <!-- Sydney -->
+            <div class="clock-card">
+                <h2 class="timezone">Sydney</h2>
+                <div class="time" id="sydney-time">--:--:--</div>
+                <p class="timezone-code">Australia/Sydney (UTC+10/+11)</p>
+            </div>
+            
+            <!-- Singapore -->
+            <div class="clock-card">
+                <h2 class="timezone">Singapore</h2>
+                <div class="time" id="singapore-time">--:--:--</div>
+                <p class="timezone-code">Asia/Singapore (UTC+8)</p>
+            </div>
+            
+            <!-- Paris -->
+            <div class="clock-card">
+                <h2 class="timezone">Paris</h2>
+                <div class="time" id="paris-time">--:--:--</div>
+                <p class="timezone-code">Europe/Paris (UTC+1/+2)</p>
+            </div>
+            
+            <!-- Los Angeles -->
+            <div class="clock-card">
+                <h2 class="timezone">Los Angeles</h2>
+                <div class="time" id="la-time">--:--:--</div>
+                <p class="timezone-code">America/Los_Angeles (UTC-8/-7)</p>
+            </div>
+        </div>
+        
+        <div class="local-info">
+            <h3>Your Local Time</h3>
+            <div class="local-time-display">
+                <div id="local-time" class="local-time">--:--:--</div>
+                <div id="local-timezone" class="local-tz">Detecting timezone...</div>
+                <div id="local-date" class="local-date">--/--/----</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
